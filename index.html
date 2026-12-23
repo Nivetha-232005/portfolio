@@ -284,8 +284,12 @@
         ['f-name','f-email','f-subject','f-message'].forEach(id => document.getElementById(id).value = '');
       } else { throw new Error(data.message || 'failed'); }
     } catch (e) {
-      show('Could not send from the form. Opening your email app instead...', false);
-      window.location.href = 'mailto:nivethapriyadharshini2021@gmail.com?subject=' + encodeURIComponent(subject || 'Portfolio message') + '&body=' + encodeURIComponent(message + '\n\nFrom: ' + name + ' (' + email + ')');
+      show('The form could not send your message. ', false);
+      const emailLink = document.createElement('a');
+      emailLink.href = 'mailto:nivethapriyadharshini2021@gmail.com?subject=' + encodeURIComponent(subject || 'Portfolio message') + '&body=' + encodeURIComponent(message + '\n\nFrom: ' + name + ' (' + email + ')');
+      emailLink.textContent = 'Open a prefilled email';
+      emailLink.style.color = 'inherit';
+      msg.append(emailLink);
     }
     btn.disabled = false;
   }
