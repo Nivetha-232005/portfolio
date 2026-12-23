@@ -127,7 +127,7 @@
 
 <nav>
   <div class="nav-inner">
-    <a href="#home" class="logo">NP.</a>
+    
     <ul class="nav-links">
       <li><a href="#home">Home</a></li>
       <li><a href="#about">About</a></li>
@@ -157,10 +157,10 @@
   <div class="hero-dots"></div>
   <div class="hero-inner">
     <div class="hero-text">
-      <div class="hero-badge"><span></span> Currently Studying · 3rd Year</div>
+      <div class="hero-badge"><span></span> Currently Studying · 4th Year</div>
       <h1 class="hero-name">Nivetha<br>Priyadharshini R</h1>
-      <p class="hero-role"><i class="fa-solid fa-code"></i> &nbsp;Java Backend Developer · DSA Learner</p>
-      <p class="hero-summary">I'm a 3rd year B.Tech (CSE) student at SSM Institute of Engineering and Technology, Dindigul. I know Java, HTML, CSS, JavaScript, and MongoDB. These days I spend a lot of time on DSA — it's something I genuinely enjoy working through.</p>
+      <p class="hero-role"><i class="fa-solid fa-code"></i> &nbsp;Java Backend Developer </p>
+      <p class="hero-summary">I'm a 4rd year B.Tech (CSE) student at SSM Institute of Engineering and Technology, Dindigul. I know Java, HTML, CSS, JavaScript, and MongoDB,postman. These days I spend a lot of time on DSA — it's something I genuinely enjoy working through.</p>
       <div class="hero-btns">
         <a href="tel:7397580160" class="btn-primary" onclick="window.location.href='tel:7397580160';return false;"><i class="fa-solid fa-phone"></i> Call Me</a>
         <a href="mailto:nivethapriyadharshini2021@gmail.com" class="btn-outline" onclick="window.location.href='mailto:nivethapriyadharshini2021@gmail.com';return false;"><i class="fa-solid fa-envelope"></i> Mail Me</a>
@@ -181,17 +181,9 @@
     <h2 class="section-title">About Me</h2>
     <div class="about-grid">
       <div class="about-intro reveal">
-        <p>Hey, I'm <strong>Nivetha Priyadharshini R</strong> — a 3rd year B.Tech CSE student from Dindigul, Tamil Nadu. I'm still in college, learning and building things along the way.</p>
-        <p>On the tech side, I work with Java, HTML, CSS, JavaScript, and MongoDB for databases. I'm also actively practising DSA — I find problem solving genuinely interesting and I try to do it regularly.</p>
+        <p>Hey, I'm <strong>Nivetha Priyadharshini RaviKumar</strong> — a 4rd year B.Tech CSE student from Dindigul, Tamil Nadu. I'm still in college, learning and building things along the way.</p>
+        <p>On the tech side, I work with Java, HTML, CSS and MongoDB for databases. I'm also actively practising DSA — I find problem solving genuinely interesting and I try to do it regularly.</p>
         <p>I'm looking for internships or opportunities where I can apply what I know and keep growing. I learn quickly and I'm not afraid to put in the work.</p>
-
-      </div>
-      <div class="skills-grid reveal">
-        <div class="skill-card"><h4><i class="fa-solid fa-laptop-code"></i> Frontend</h4><div class="skill-tags"><span class="tag">HTML5</span><span class="tag">CSS</span></div></div>
-        <div class="skill-card"><h4><i class="fa-solid fa-server"></i> Backend</h4><div class="skill-tags"><span class="tag">Java</span><span class="tag">Spring Boot</span></div></div>
-        <div class="skill-card"><h4><i class="fa-solid fa-database"></i> Database</h4><div class="skill-tags"><span class="tag">MongoDB</span><span class="tag">SQL</span></div></div>
-        <div class="skill-card"><h4><i class="fa-solid fa-wrench"></i> Tools</h4><div class="skill-tags"><span class="tag">Git</span><span class="tag">VS Code</span><span class="tag">IntelliJ</span></div></div>
-      </div>
     </div>
   </div>
 </section>
@@ -284,7 +276,7 @@
         ['f-name','f-email','f-subject','f-message'].forEach(id => document.getElementById(id).value = '');
       } else { throw new Error(data.message || 'failed'); }
     } catch (e) {
-      show('The form could not send your message. ', false);
+      show('The form could not send your message. If this is the first submission, check the recipient Gmail inbox and Spam folder for FormSubmit’s activation email and confirm the address. ', false);
       const emailLink = document.createElement('a');
       emailLink.href = 'mailto:nivethapriyadharshini2021@gmail.com?subject=' + encodeURIComponent(subject || 'Portfolio message') + '&body=' + encodeURIComponent(message + '\n\nFrom: ' + name + ' (' + email + ')');
       emailLink.textContent = 'Open a prefilled email';
